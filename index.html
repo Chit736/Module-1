@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- ဒီ link ကတော့ swiper ကယူထားတာ -->
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+    <!-- ဒီ link ကတော့ font-awesome-libraries ကယူထားတာ -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- AOS animation css -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- <favicon link ဆိုတာက document ကို ပုံထည့်တာမျိုးပါဗျ-->
+    <link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon">
+</head>
+
+<body>
+    
+
+    <header>
+        <nav>
+            <!-- logo right   navbar က  left ( div အုပ်စုက ညာ ul အုပ်စုက ဘယ် ) -->
+            <div class="Logo">
+                <a href=""> Logo</a>
+            </div>
+
+            <ul class="navbar">
+                <li> <a href="index.html" class="active"> Home </a></li>
+                <li> <a href="shop.html"> Shop </a></li>
+                <li> <a href="content.html"> Content </a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- swiper အပိုင်း -->
+        <section id="slide">
+            <!-- (swiper မှာဆိုရင် swiper, swiper-wrapper , swiper-slide -image ဆိုပြီးရှိတယ်) -->
+            <div class="swiper mySwiper">
+                <div class="swiper-wrapper">
+
+                   
+                    <div class="swiper-slide">
+                        <img src="images/handphone.jpg" alt="">
+                    </div>
+            
+                    <div class="swiper-slide">
+                        <img src="images/Roll-Royce - Copy.jpg" alt="">
+                    </div>
+
+                    <div class="swiper-button-next"></div>
+                    <div class="swiper-button-prev"></div>
+
+
+
+                    <div class="swiper-scrollbar"></div>
+                    <div class="swiper-pagination"></div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- about us  အပိုင်း -->
+
+        <section id="about-us">
+
+            <div class="about-container">
+                <!-- data-aos ကို aos animation က copy ယူထားတာပါ -->
+                <div class="left" data-aos="fade-right" data-aos-dely="1000">
+                    <img src="images/handphone.jpg" alt="">
+                </div>
+
+                <div class="right">
+                    <small> About Us</small>
+                    <h1> Lorem Ipsum</h1>
+                    <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi at illum aliquid unde nisi?
+                        Fugiat, error assumenda! Enim quas perspiciatis eos corrupti eum. Explicabo, esse. Omnis ratione
+                        officiis dolore inventore?</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- next section   - this is service container-->
+        <section id="service">
+            <div class="service-container">
+                <h1>Why shop with us</h1>
+                <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Unde fugiat recusandae error eligendi saepe
+                    aliquid quo quae molestias possimus sapiente eum itaque esse maiores, at veniam illo cumque
+                    provident minus?</p>
+                <!-- card-1    -->
+                <div class="service-card">
+                    <div class="card" data-aos="fade-up" data-aos-dely="1000">
+                        <i class="fa-solid fa-truck"></i>
+                        <h2> Fast Delivery</h2>
+                        <p> Free shipping to all township</p>
+                    </div>
+
+                    <!-- card - 2 -->
+                    <div class="card" data-aos="fade-up" data-aos-dely="1000">
+                        <i class="fa-solid fa-shield"></i>
+                        <h1> Secure Payment</h1>
+                        <p> Your payment system is secure with our enctyped system</p>
+                    </div>
+                    <!-- card 3 -->
+                    <div class="card" data-aos="fade-up" data-aos-dely="1000">
+                        <i class="fa-solid fa-headset"></i>
+                        <h2> 24/7 support</h2>
+                        <p> Our dedicated team is here to help your anytime.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+
+
+    </main>
+
+    <footer>
+        <p> &copy; 2026 My website. All right reserve.</p>
+    </footer>
+
+    <!-- ဒီ links ကတော့ swiper ကယူထားတာ -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <!-- aos-animation js  ( javascript ဆိုတာက အပါ်မှာထားမှာအလုပ်လုပ်တယ်) -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+        var swiper = new Swiper(".mySwiper", {
+            loop: true,
+            autoplay: { delay: 3000 },
+            speed: 3000,
+            effect: 'flip',
+            //fade,slide,coverflow,flip
+
+            naviagtion: {
+                nextEl: ".swiper-button-next",
+                nextEl: ".swiper-button-prev",
+            },
+
+            scrollbar: {
+                el: ".swiper-scrollbar",
+            },
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true,
+            }
+        })
+    </script>
+    <!-- AOS animation -->
+    <script>
+        AOS.init();
+    </script>
+    <!-- AOS animation js -->
+
+</body>
+
+</html>
